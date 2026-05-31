@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<urlset xmins="http://www.google.com/schemas/sitemap/0.84">
+		<url>
+			<loc>http://example-blog-postit.pl/</loc>
+			<lastmod>2021-12-08</lastmod>
+		</url>
+		<url>
+			<loc>http://example-blog-postit.pl/all-posts.php</loc>
+			<lastmod>2021-12-08</lastmod>
+		</url>
+		<url>
+			<loc>http://example-blog-postit.pl/reviews.php?page=1</loc>
+			<lastmod>2021-12-08</lastmod>
+		</url>
+	</urlset>

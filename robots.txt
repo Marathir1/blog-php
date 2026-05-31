@@ -1,0 +1,4 @@
+User-agent: Googlebot
+Disallow: /styles/
+Disallow: /controllers/
+Disallow: /scripts/

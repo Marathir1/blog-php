@@ -1,0 +1,51 @@
+body {
+	width: 1600px;
+	position: relative;
+	margin: 0 auto 0 auto;
+	font-size: 80%;
+}
+
+.main-content {
+	margin-left: 200px;
+	padding: 25px;
+}
+header.page-header {
+	margin: 0;
+	padding: 0;
+	background: no-repeat url("media/main_banner.jpg");
+	width: 1600px;
+	height: 600px;
+}
+header.page-header h1 {
+	color: saddlebrown;
+	text-align: right;
+	padding: 50px;
+	font-size: 300%;
+}
+
+aside.sidebar {
+	position: relative;
+	float: left;
+	width: 200px;
+	margin-top: 30px
+}
+
+aside.sidebar-list li {
+	margin-bottom: 3px;
+	display: block;
+}
+aside.sidebar-list li a {
+	display: block;
+	padding: 0.5em 0 0.5em 1em;
+
+	border-color: white gray gray white;
+	border-style: solid;
+	font-weight: bold;
+	text-decoration: none;
+	color: navy;
+}
+aside.sidebar-list li a:hover {
+	color: black;
+	background: white;
+	border-color: gray white white navy;
+}

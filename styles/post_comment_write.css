@@ -1,0 +1,6 @@
+fieldset span {
+    color:red
+}
+fieldset input,textarea {
+    margin-left: 2em;
+}
